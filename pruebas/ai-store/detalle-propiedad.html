@@ -41,7 +41,12 @@
 /* Texto auxiliar más cómodo en móvil y escritorio. */
 .kicker,.section-head p,.see,.property-meta,.property-card small,.filter-label,.search-field label,.search-field select,.search-field input,.reel-info small,.reel-info span,.top,.map-note,.property-badge{font-size:max(12px,.75rem)}
 @media(max-width:760px){.brand{max-width:48%;font-size:clamp(14px,3.8vw,17px)}.navin{gap:8px}.links{min-width:0}}
-</style></head>
+</style><style id="responsive-small-screen-fix">
+/* Ajustes de contención para móviles pequeños; no altera colores ni identidad visual. */
+@media(max-width:420px){.wrap{width:calc(100% - 24px)}.detail-content{min-width:0}.detail-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-specs{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-content>*{min-width:0}.detail-content h1,.detail-content p{overflow-wrap:anywhere}}
+@media(max-width:360px){.detail-gallery{height:245px}.detail-content{padding:13px}.detail-fact{padding:9px 6px}}
+</style>
+</head>
 <body>
 <div class="top"><div class="wrap"><span>PROPIEDADES SELECCIONADAS · ASESORÍA PERSONALIZADA</span><span>Honduras · Compra y alquiler</span></div></div>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#inicio"><span class="brandmark">A</span><span>ALTURA <span style="font-weight:500;color:#71818a">REALTY</span></span></a><nav class="links"><a href="#propiedades">Propiedades</a><a href="#destinos">Zonas</a><a href="#mapa">Explorar mapa</a><a href="#contacto">Contacto</a></nav><div class="navright"><a class="btn btn-line" href="#propiedades">Ver propiedades</a><a class="btn btn-dark" href="#contacto">Hablar con un asesor ↗</a></div></div></header>
