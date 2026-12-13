@@ -69,6 +69,33 @@
 @media(max-width:900px){.search-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.search-intro{grid-column:1/-1}.search-button{grid-column:span 2}}
 @media(max-width:600px){.announcement{font-size:12px;letter-spacing:.04em;text-align:center;padding:0 8px}.wordmark span{font-size:12px;letter-spacing:.08em}.header-cta{font-size:12px;max-width:88px;text-align:right;line-height:1.3}.eyebrow,.eyebrow-dark,.hero-index,.feature-info small,.feature-info span,.feature-price,.property-location,.property-meta,.property-tag,.property-action button,.collection-card span,.footer h4,.footer-bottom,.text-link,.menu-panel a{font-size:12px}.hero-copy p,.intro p,.story-copy p,.contact-inner p{font-size:15px}.search-panel{padding:27px 14px 16px;gap:10px}.search-panel:after{left:14px;width:44px;height:44px;top:-22px;font-size:29px}.search-intro{padding-left:42px;align-items:flex-start;flex-direction:column;gap:4px}.search-intro strong{font-size:22px}.search-intro span{font-size:12px}.search-field{padding:10px}.search-field label{font-size:12px}.search-field select,.search-field input{font-size:14px}.search-button{font-size:12px;min-height:50px}.collection-card span{font-size:12px}.footer p,.footer a{font-size:12px}}
 @media(max-width:360px){.search-panel{grid-template-columns:1fr}.search-intro,.search-button{grid-column:auto}.wordmark span{font-size:12px;letter-spacing:.03em}}
+
+/* Refinamiento de legibilidad y buscador destacado */
+body{font-size:14px}
+.announcement{font-size:12px;letter-spacing:.13em}
+.menu-label,.header-cta,.wordmark span,.eyebrow,.eyebrow-dark,.hero-index,
+.search-field label,.search-button,.text-link,.feature-info small,.property-location,
+.property-tag,.property-action button,.collection-card span,.footer h4,.footer p,
+.footer a,.footer-bottom,.contact-inner p{font-size:12px}
+.search-panel{position:relative;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:12px;padding:27px 25px 22px;border:1px solid #cbb994;border-radius:5px;background:linear-gradient(135deg,#fffefa 0%,#f8f2e7 100%);box-shadow:0 18px 44px #26352d1c,0 0 0 5px #ad87560d;transition:box-shadow .25s,transform .25s}
+.search-panel:before{content:"⌕  BUSCADOR DE PROPIEDADES";position:absolute;left:24px;top:-15px;background:var(--deep);color:#fff;padding:8px 15px;font-size:12px;font-weight:700;letter-spacing:.15em;box-shadow:0 6px 18px #26352d35}
+.search-panel:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #ffffffb8}
+.search-panel:hover{box-shadow:0 22px 55px #26352d26,0 0 0 6px #ad87561a;transform:translateY(-2px)}
+.search-field{position:relative;z-index:1;background:#fff;border:1px solid #e3dccf;padding:13px 14px 9px;min-height:76px;transition:border-color .2s,box-shadow .2s}
+.search-field:focus-within{border-color:var(--bronze);box-shadow:0 0 0 3px #ad87561c}
+.search-field label{font-weight:800;color:#8a6b43;letter-spacing:.12em}
+.search-field select,.search-field input{font-size:14px;padding:8px 0;color:var(--ink);font-weight:600}
+.search-button{position:relative;z-index:1;min-height:76px;padding:14px 22px;background:var(--deep);color:#fff;border:1px solid var(--deep);box-shadow:0 8px 20px #26352d35;transition:transform .2s,box-shadow .2s,background .2s}
+.search-button:hover{background:#ad8756;border-color:#ad8756;transform:translateY(-3px);box-shadow:0 13px 25px #ad875655}
+.hero-copy p,.intro p,.story-copy p,.modal-card p{font-size:14px}
+.property-meta,.property-action span,.feature-info span{font-size:12px}
+.property h3{font-size:25px}.property-price{font-size:15px}
+.collection-card h3{font-size:25px}
+.footer-brand{font-size:27px}
+@media(max-width:900px){.search-panel{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:31px}.search-button{grid-column:span 2;min-height:56px}}
+@media(max-width:600px){.search-panel{grid-template-columns:1fr;gap:9px;padding:31px 13px 14px}.search-panel:before{left:13px;font-size:12px}.search-button{grid-column:auto;min-height:54px}.search-field{min-height:68px}.hero-copy p,.intro p,.story-copy p{font-size:14px}.footer p,.footer a,.footer-bottom{font-size:12px}.wordmark span{font-size:12px;letter-spacing:.12em}.menu-label{display:none}}
+@media(max-width:360px){.wordmark span{font-size:10px}.search-panel:before{font-size:11px}}
+
 </style>
 </head>
 <body>
